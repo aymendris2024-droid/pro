@@ -1,0 +1,178 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:#111;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#ff4b5c;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#ff4b5c;
+}
+
+/* LOGIN */
+.main{
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    background:white;
+    width:350px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+    text-align:center;
+    color:black;
+}
+
+.container h2{
+    margin-bottom:20px;
+}
+
+.container input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+.container button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:10px;
+    background:#2c5364;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.container button:hover{
+    background:#203a43;
+}
+
+.create{
+    margin-top:15px;
+    font-size:14px;
+}
+
+.create a{
+    color:#2c5364;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+/* DASHBOARD */
+.dashboard{
+    display:none;
+    padding:50px;
+    text-align:center;
+    color:black;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:40px 0;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    width:200px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.add-project{
+    padding:12px 25px;
+    background:#111;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* PROFILE */
+.profile{
+    display:none;
+    padding:50px;
+    max-width:800px;
+    margin:auto;
+    color:black;
+}
+
+.profile-header{
+    text-align:center;
+}
+
+.profile-header img{
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+.skill{
+    margin-bottom:15px;
+}
+
+.bar{
+    background:#ddd;
+    height:8px;
+    border-radius:10px;
+}
+
+.bar div{
+    background:#ff4b5c;
+    height:8px;
+    border-radius:10px;
+}
+
+.project-card{
+    background:#f4f4f4;
+    padding:15px;
+    margin:10px 0;
+    border-radius:10px;
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dev Arena</title>
+<link rel="stylesheet" href="aymen.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">DEV <span>ARENA</span></div>
+    <ul class="nav-links">
+        <li><a onclick="showLogin()">Login</a></li>
+        <li><a onclick="showDashboard()">Dashboard</a></li>
+        <li><a onclick="showProfile()">Profile</a></li>
+    </ul>
+</nav>
+
+<!-- LOGIN -->
+<div class="main" id="login">
+    <div class="container">
+        <h2>Sign In to Your Account</h2>
+
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+
+        <button onclick="showDashboard()">SUBMIT</button>
+
+        <p class="create">
+            New here? <a href="#">Create Account</a>
+        </p>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard" id="dashboard">
+    <h1>Welcome, Aymen 👋</h1>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Rank</h3>
+            <p>Junior 🥉</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Points</h3>
+            <p>120</p>
+        </div>
+
+        <div class="card">
+            <h3>Projects</h3>
+            <p>5</p>
+        </div>
+    </div>
+
+    <button class="add-project" onclick="showProfile()">Go to Profile</button>
+</div>
+
+<!-- PROFILE -->
+<div class="profile" id="profile">
+
+    <div class="profile-header">
+        <img src="https://via.placeholder.com/120" alt="Profile">
+        <h2>Aymen Driss</h2>
+        <p>Full Stack Developer</p>
+    </div>
+
+    <div class="skills">
+        <h3>Skills</h3>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="bar"><div style="width:90%"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="bar"><div style="width:85%"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="bar"><div style="width:70%"></div></div>
+        </div>
+    </div>
+
+    <div class="projects">
+        <h3>Projects</h3>
+        <div class="project-card">Portfolio Website</div>
+        <div class="project-card">E-commerce App</div>
+    </div>
+
+    <button class="add-project" onclick="showDashboard()">Back to Dashboard</button>
+</div>
+
+<script>
+function showLogin(){
+    document.getElementById("login").style.display="flex";
+    document.getElementById("dashboard").style.display="none";
+    document.getElementById("profile").style.display="none";
+}
+
+function showDashboard(){
+    document.getElementById("login").style.display="none";
+    document.getElementById("dashboard").style.display="block";
+    document.getElementById("profile").style.display="none";
+}
+
+function showProfile(){
+    document.getElementById("login").style.display="none";
+    document.getElementById("dashboard").style.display="none";
+    document.getElementById("profile").style.display="block";
+}
+
+showLogin();
+</script>
+
+</body>
+</html>
